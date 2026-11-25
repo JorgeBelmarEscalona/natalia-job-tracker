@@ -1,37 +1,5 @@
 [
   {
-    "id": "ejecutivo-a-de-cobranza-3909082",
-    "fecha": "2026-11-18",
-    "cargo": "EJECUTIVO/A DE COBRANZA",
-    "empresa": "Dell'Oro Abogados",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/ejecutivo-a-de-cobranza-3909082"
-  },
-  {
-    "id": "encargada-o-de-finanzas-y-control-de-gestion-3934231",
-    "fecha": "2026-11-18",
-    "cargo": "Encargada/o de Finanzas y Control de Gestión",
-    "empresa": "GradoClima",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/encargada-o-de-finanzas-y-control-de-gestion-3934231"
-  },
-  {
-    "id": "tesorero-a-3934547",
-    "fecha": "2026-11-18",
-    "cargo": "Tesorero/a",
-    "empresa": "Soteco",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/tesorero-a-3934547"
-  },
-  {
-    "id": "analista-administrativo-a-de-pagos-y-proveedores-huechuraba-3934856",
-    "fecha": "2026-11-18",
-    "cargo": "Analista Administrativo(a) de Pagos y Proveedores - Huechuraba",
-    "empresa": "DFV Ingeniería y Gestión",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-administrativo-a-de-pagos-y-proveedores-huechuraba-3934856"
-  },
-  {
     "id": "analista-contable-3935443",
     "fecha": "2026-11-19",
     "cargo": "ANALISTA CONTABLE",
@@ -48,28 +16,12 @@
     "link": "https://www.chiletrabajos.cl/trabajo/analista-de-cobranzas-3935120"
   },
   {
-    "id": "asistente-contable-y-de-rendiciones-3928086",
-    "fecha": "2026-11-18",
-    "cargo": "Asistente Contable y de Rendiciones",
-    "empresa": "EMPRESA",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-contable-y-de-rendiciones-3928086"
-  },
-  {
     "id": "auditor-senior-con-ingles-ideal-experiencia-mineria-para-las-condes-3926009",
     "fecha": "2026-11-19",
     "cargo": "AUDITOR SENIOR-CON INGLES IDEAL EXPERIENCIA MINERIA PARA LAS CONDES",
     "empresa": "Empresa Minería",
     "comuna": "Las Condes",
     "link": "https://www.chiletrabajos.cl/trabajo/auditor-senior-con-ingles-ideal-experiencia-mineria-para-las-condes-3926009"
-  },
-  {
-    "id": "encargado-a-de-administracion-y-gestion-de-personas-3934899",
-    "fecha": "2026-11-18",
-    "cargo": "Encargado(a) de Administración y Gestión de Personas",
-    "empresa": "Consultora externa para empresa SETRAM",
-    "comuna": "La Reina",
-    "link": "https://www.chiletrabajos.cl/trabajo/encargado-a-de-administracion-y-gestion-de-personas-3934899"
   },
   {
     "id": "finance-controller-3935481",
@@ -110,30 +62,6 @@
     "empresa": "PERNOS KIM",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-contable-3935608"
-  },
-  {
-    "id": "auditor-senior-ingles-experiencia-industria-minera-para-las-condes-3890773",
-    "fecha": "2026-11-18",
-    "cargo": "AUDITOR SENIOR-INGLES EXPERIENCIA INDUSTRIA MINERA PARA LAS CONDES",
-    "empresa": "Empresa Minería",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/auditor-senior-ingles-experiencia-industria-minera-para-las-condes-3890773"
-  },
-  {
-    "id": "contador-a-auditor-senior-experiencia-industria-minera-con-ingles-las-condes-3892890",
-    "fecha": "2026-11-18",
-    "cargo": "CONTADOR(A) AUDITOR SENIOR-EXPERIENCIA INDUSTRIA MINERA CON INGLÉS LAS CONDES",
-    "empresa": "Empresa Minería",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/contador-a-auditor-senior-experiencia-industria-minera-con-ingles-las-condes-3892890"
-  },
-  {
-    "id": "contador-auditor-senior-con-ingles-para-las-condes-3926447",
-    "fecha": "2026-11-18",
-    "cargo": "CONTADOR AUDITOR SENIOR-CON INGLES PARA LAS CONDES",
-    "empresa": "Empresa Minería",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/contador-auditor-senior-con-ingles-para-las-condes-3926447"
   },
   {
     "id": "encargado-a-de-control-de-gestion-3936211",
@@ -230,5 +158,101 @@
     "empresa": "Seguridad Phoenix",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/contador-a-auditor-a-administracion-y-finanzas-modalidad-hibrida-3937484"
+  },
+  {
+    "id": "administrativo-analista-de-auditoria-y-kpi-del-area-juridica-3867585",
+    "fecha": "2026-11-25",
+    "cargo": "Administrativo Analista de Auditoría y KPI del Área Jurídica",
+    "empresa": "Alfaro y Madariaga Ltda",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-analista-de-auditoria-y-kpi-del-area-juridica-3867585"
+  },
+  {
+    "id": "analista-de-contabilidad-y-finanzas-sap-excluyente-3938332",
+    "fecha": "2026-11-24",
+    "cargo": "Analista de Contabilidad y Finanzas – SAP Excluyente",
+    "empresa": "Health Hunter",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-contabilidad-y-finanzas-sap-excluyente-3938332"
+  },
+  {
+    "id": "analista-de-facturacion-huechuraba-reemplazo-lm-3937694",
+    "fecha": "2026-11-24",
+    "cargo": "Analista de Facturación / Huechuraba (Reemplazo LM)",
+    "empresa": "Inti Padilla",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-facturacion-huechuraba-reemplazo-lm-3937694"
+  },
+  {
+    "id": "analista-de-facturacion-huechuraba-reemplazo-lm-3937817",
+    "fecha": "2026-11-24",
+    "cargo": "Analista de Facturación / Huechuraba (Reemplazo LM)",
+    "empresa": "Inti Padilla",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-facturacion-huechuraba-reemplazo-lm-3937817"
+  },
+  {
+    "id": "analista-financiero-de-ingresos-3938818",
+    "fecha": "2026-11-25",
+    "cargo": "Analista Financiero de ingresos",
+    "empresa": "Dartel Electricidad",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-financiero-de-ingresos-3938818"
+  },
+  {
+    "id": "asistente-de-finanzas-3938357",
+    "fecha": "2026-11-24",
+    "cargo": "ASISTENTE DE FINANZAS",
+    "empresa": "SHIMANO Chile",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-finanzas-3938357"
+  },
+  {
+    "id": "asistente-de-finanzas-y-abastecimiento-reemplazo-pre-y-post-natal-santiago-3938510",
+    "fecha": "2026-11-25",
+    "cargo": "ASISTENTE DE FINANZAS Y ABASTECIMIENTO (REEMPLAZO PRE Y POST NATAL) - SANTIAGO",
+    "empresa": "Norden Clean Spa",
+    "comuna": "Providencia",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-finanzas-y-abastecimiento-reemplazo-pre-y-post-natal-santiago-3938510"
+  },
+  {
+    "id": "contador-3906431",
+    "fecha": "2026-11-24",
+    "cargo": "Contador",
+    "empresa": "Confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/contador-3906431"
+  },
+  {
+    "id": "coordinador-a-administrativo-a-y-de-control-operativo-reemplazo-de-vacacione-3938815",
+    "fecha": "2026-11-25",
+    "cargo": "Coordinador(a) Administrativo(a) y de Control Operativo – Reemplazo de Vacacione",
+    "empresa": "osgroup",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/coordinador-a-administrativo-a-y-de-control-operativo-reemplazo-de-vacacione-3938815"
+  },
+  {
+    "id": "encargada-de-finanzas-y-abastecimiento-santiago-3938556",
+    "fecha": "2026-11-25",
+    "cargo": "ENCARGADA DE FINANZAS Y ABASTECIMIENTO - SANTIAGO",
+    "empresa": "Norden Clean Spa",
+    "comuna": "Providencia",
+    "link": "https://www.chiletrabajos.cl/trabajo/encargada-de-finanzas-y-abastecimiento-santiago-3938556"
+  },
+  {
+    "id": "reemplazo-asistente-de-tesoreria-con-experiencia-las-condes-3938979",
+    "fecha": "2026-11-25",
+    "cargo": "Reemplazo Asistente de Tesorería con Experiencia - Las Condes",
+    "empresa": "Xinerlink",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/reemplazo-asistente-de-tesoreria-con-experiencia-las-condes-3938979"
+  },
+  {
+    "id": "tesorero-a-corporativo-3932047",
+    "fecha": "2026-11-24",
+    "cargo": "TESORERO/A CORPORATIVO",
+    "empresa": "Confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/tesorero-a-corporativo-3932047"
   }
 ]
