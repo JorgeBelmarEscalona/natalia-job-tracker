@@ -1,45 +1,5 @@
 [
   {
-    "id": "analista-contable-3935443",
-    "fecha": "2026-11-19",
-    "cargo": "ANALISTA CONTABLE",
-    "empresa": "CONFIDENCIAL",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-3935443"
-  },
-  {
-    "id": "analista-de-cobranzas-3935120",
-    "fecha": "2026-11-19",
-    "cargo": "ANALISTA DE COBRANZAS",
-    "empresa": "confidencial",
-    "comuna": "Providencia",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-cobranzas-3935120"
-  },
-  {
-    "id": "auditor-senior-con-ingles-ideal-experiencia-mineria-para-las-condes-3926009",
-    "fecha": "2026-11-19",
-    "cargo": "AUDITOR SENIOR-CON INGLES IDEAL EXPERIENCIA MINERIA PARA LAS CONDES",
-    "empresa": "Empresa Minería",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/auditor-senior-con-ingles-ideal-experiencia-mineria-para-las-condes-3926009"
-  },
-  {
-    "id": "finance-controller-3935481",
-    "fecha": "2026-11-19",
-    "cargo": "Finance Controller",
-    "empresa": "TRC Recruitme",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/finance-controller-3935481"
-  },
-  {
-    "id": "junior-contable-3881376",
-    "fecha": "2026-11-19",
-    "cargo": "Junior contable",
-    "empresa": "Mr Joy",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/junior-contable-3881376"
-  },
-  {
     "id": "analista-control-de-gestion-junior-3935966",
     "fecha": "2026-11-20",
     "cargo": "Analista Control de Gestión Junior",
@@ -54,14 +14,6 @@
     "empresa": "Importante empresa constructora",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/analista-de-cobranza-serviu-3936206"
-  },
-  {
-    "id": "asistente-administrativo-contable-3935608",
-    "fecha": "2026-11-19",
-    "cargo": "ASISTENTE ADMINISTRATIVO CONTABLE",
-    "empresa": "PERNOS KIM",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-contable-3935608"
   },
   {
     "id": "encargado-a-de-control-de-gestion-3936211",
@@ -254,5 +206,93 @@
     "empresa": "Confidencial",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/tesorero-a-corporativo-3932047"
+  },
+  {
+    "id": "administrativo-a-de-cobranza-por-3-meses-a-honorarios-3939307",
+    "fecha": "2026-11-26",
+    "cargo": "Administrativo/a de Cobranza por 3 meses (a honorarios)",
+    "empresa": "INTERCLÍNICA CORDILLERA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-a-de-cobranza-por-3-meses-a-honorarios-3939307"
+  },
+  {
+    "id": "administrativo-de-finanzas-3939575",
+    "fecha": "2026-11-26",
+    "cargo": "ADMINISTRATIVO DE FINANZAS",
+    "empresa": "Importante empresa del rubro",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-de-finanzas-3939575"
+  },
+  {
+    "id": "analista-contable-3935443",
+    "fecha": "2026-11-26",
+    "cargo": "ANALISTA CONTABLE",
+    "empresa": "EMPRESA INMOBILIARIA Y CONSTRUCTORA ",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-3935443"
+  },
+  {
+    "id": "analista-contable-3939207",
+    "fecha": "2026-11-26",
+    "cargo": "Analista Contable",
+    "empresa": "Holding Grupo Feria",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-3939207"
+  },
+  {
+    "id": "analista-de-cobranzas-3939455",
+    "fecha": "2026-11-26",
+    "cargo": "ANALISTA DE COBRANZAS",
+    "empresa": "COMERCIALIZADORA LAS AMERICAS SA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-cobranzas-3939455"
+  },
+  {
+    "id": "analista-financiero-de-recaudaciones-3938818",
+    "fecha": "2026-11-25",
+    "cargo": "Analista Financiero de Recaudaciones",
+    "empresa": "Dartel Electricidad",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-financiero-de-recaudaciones-3938818"
+  },
+  {
+    "id": "analista-medios-de-pago-3939100",
+    "fecha": "2026-11-25",
+    "cargo": "Analista Medios de Pago /",
+    "empresa": "Empresa Líder en Tecnología",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-medios-de-pago-3939100"
+  },
+  {
+    "id": "asistente-de-facturacion-y-cobranza-3939512",
+    "fecha": "2026-11-26",
+    "cargo": "Asistente de Facturación y Cobranza",
+    "empresa": "Empresa de Tecnología",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-facturacion-y-cobranza-3939512"
+  },
+  {
+    "id": "auditor-senior-ingles-experiencia-industria-minera-para-las-condes-3890773",
+    "fecha": "2026-11-26",
+    "cargo": "AUDITOR SENIOR-INGLES EXPERIENCIA INDUSTRIA MINERA PARA LAS CONDES",
+    "empresa": "Empresa Minería",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/auditor-senior-ingles-experiencia-industria-minera-para-las-condes-3890773"
+  },
+  {
+    "id": "contador-a-auditor-senior-experiencia-industria-minera-con-ingles-las-condes-3892890",
+    "fecha": "2026-11-26",
+    "cargo": "CONTADOR(A) AUDITOR SENIOR-EXPERIENCIA INDUSTRIA MINERA CON INGLÉS LAS CONDES",
+    "empresa": "Empresa Minería",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/contador-a-auditor-senior-experiencia-industria-minera-con-ingles-las-condes-3892890"
+  },
+  {
+    "id": "tesorero-tesorera-3663283",
+    "fecha": "2026-11-26",
+    "cargo": "Tesorero / Tesorera",
+    "empresa": "Confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/tesorero-tesorera-3663283"
   }
 ]
