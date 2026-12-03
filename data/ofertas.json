@@ -1,77 +1,5 @@
 [
   {
-    "id": "administrativo-a-de-cobranza-por-3-meses-a-honorarios-3939307",
-    "fecha": "2026-11-26",
-    "cargo": "Administrativo/a de Cobranza por 3 meses (a honorarios)",
-    "empresa": "INTERCLÍNICA CORDILLERA",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-a-de-cobranza-por-3-meses-a-honorarios-3939307"
-  },
-  {
-    "id": "administrativo-de-finanzas-3939575",
-    "fecha": "2026-11-26",
-    "cargo": "ADMINISTRATIVO DE FINANZAS",
-    "empresa": "Importante empresa del rubro",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-de-finanzas-3939575"
-  },
-  {
-    "id": "analista-contable-3935443",
-    "fecha": "2026-11-26",
-    "cargo": "ANALISTA CONTABLE",
-    "empresa": "EMPRESA INMOBILIARIA Y CONSTRUCTORA ",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-3935443"
-  },
-  {
-    "id": "analista-contable-3939207",
-    "fecha": "2026-11-26",
-    "cargo": "Analista Contable",
-    "empresa": "Holding Grupo Feria",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-3939207"
-  },
-  {
-    "id": "analista-de-cobranzas-3939455",
-    "fecha": "2026-11-26",
-    "cargo": "ANALISTA DE COBRANZAS",
-    "empresa": "COMERCIALIZADORA LAS AMERICAS SA",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-cobranzas-3939455"
-  },
-  {
-    "id": "asistente-de-facturacion-y-cobranza-3939512",
-    "fecha": "2026-11-26",
-    "cargo": "Asistente de Facturación y Cobranza",
-    "empresa": "Empresa de Tecnología",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-facturacion-y-cobranza-3939512"
-  },
-  {
-    "id": "auditor-senior-ingles-experiencia-industria-minera-para-las-condes-3890773",
-    "fecha": "2026-11-26",
-    "cargo": "AUDITOR SENIOR-INGLES EXPERIENCIA INDUSTRIA MINERA PARA LAS CONDES",
-    "empresa": "Empresa Minería",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/auditor-senior-ingles-experiencia-industria-minera-para-las-condes-3890773"
-  },
-  {
-    "id": "contador-a-auditor-senior-experiencia-industria-minera-con-ingles-las-condes-3892890",
-    "fecha": "2026-11-26",
-    "cargo": "CONTADOR(A) AUDITOR SENIOR-EXPERIENCIA INDUSTRIA MINERA CON INGLÉS LAS CONDES",
-    "empresa": "Empresa Minería",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/contador-a-auditor-senior-experiencia-industria-minera-con-ingles-las-condes-3892890"
-  },
-  {
-    "id": "tesorero-tesorera-3663283",
-    "fecha": "2026-11-26",
-    "cargo": "Tesorero / Tesorera",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/tesorero-tesorera-3663283"
-  },
-  {
     "id": "analista-de-contabilidad-y-control-de-gestion-quilicura-3940161",
     "fecha": "2026-11-27",
     "cargo": "Analista de Contabilidad y Control de Gestión Quilicura",
@@ -318,5 +246,117 @@
     "empresa": "Degraf",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-de-excelencia-operacional-3942061"
+  },
+  {
+    "id": "administrativo-contable-3942846",
+    "fecha": "2026-12-02",
+    "cargo": "Administrativo Contable",
+    "empresa": "Empresa productiva",
+    "comuna": "Providencia",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-contable-3942846"
+  },
+  {
+    "id": "administrativo-contable-junior-3942603",
+    "fecha": "2026-12-02",
+    "cargo": "Administrativo Contable Junior",
+    "empresa": "Serviex S.A.",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-contable-junior-3942603"
+  },
+  {
+    "id": "analista-contable-3935443",
+    "fecha": "2026-12-03",
+    "cargo": "ANALISTA CONTABLE",
+    "empresa": "EMPRESA INMOBILIARIA Y CONSTRUCTORA ",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-3935443"
+  },
+  {
+    "id": "analista-de-control-de-gestion-junior-3943141",
+    "fecha": "2026-12-03",
+    "cargo": "Analista de control de gestión Junior",
+    "empresa": "Grupo Cetep",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-control-de-gestion-junior-3943141"
+  },
+  {
+    "id": "analista-de-facturacion-huechuraba-santiago-3942856",
+    "fecha": "2026-12-02",
+    "cargo": "Analista de Facturación Huechuraba Santiago",
+    "empresa": "Confisencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-facturacion-huechuraba-santiago-3942856"
+  },
+  {
+    "id": "analista-de-planificacion-y-control-de-gestion-3942726",
+    "fecha": "2026-12-02",
+    "cargo": "Analista de Planificación y Control de Gestión",
+    "empresa": "GrupoEuro",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-planificacion-y-control-de-gestion-3942726"
+  },
+  {
+    "id": "analista-de-precios-3942884",
+    "fecha": "2026-12-02",
+    "cargo": "Analista de Precios",
+    "empresa": "Randstad",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-precios-3942884"
+  },
+  {
+    "id": "analista-de-precios-3942885",
+    "fecha": "2026-12-02",
+    "cargo": "Analista de Precios",
+    "empresa": "Randstad",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-precios-3942885"
+  },
+  {
+    "id": "analista-ejecutivo-a-de-cobranza-freight-forwarder-3940895",
+    "fecha": "2026-12-02",
+    "cargo": "Analista / Ejecutivo(a) de Cobranza - Freight Forwarder",
+    "empresa": "confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-ejecutivo-a-de-cobranza-freight-forwarder-3940895"
+  },
+  {
+    "id": "asistente-administrativo-a-contable-oferta-laboral-inclusiva-3942796",
+    "fecha": "2026-12-02",
+    "cargo": "Asistente administrativo/a contable - oferta laboral inclusiva",
+    "empresa": "Avanza inclusión",
+    "comuna": "Providencia",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-contable-oferta-laboral-inclusiva-3942796"
+  },
+  {
+    "id": "asistente-comercial-3942702",
+    "fecha": "2026-12-02",
+    "cargo": "Asistente Comercial",
+    "empresa": "Globalmarket",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-comercial-3942702"
+  },
+  {
+    "id": "asistente-contable-jornada-completa-programa-pee-quinta-normal-rm-3942641",
+    "fecha": "2026-12-02",
+    "cargo": "ASISTENTE CONTABLE, jornada completa, programa PEE QUINTA NORMAL, R.M.",
+    "empresa": "FUNDACION CIUDAD DEL NIÑO",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-contable-jornada-completa-programa-pee-quinta-normal-rm-3942641"
+  },
+  {
+    "id": "auditor-senior-ingles-experiencia-industria-minera-para-las-condes-3890773",
+    "fecha": "2026-12-02",
+    "cargo": "AUDITOR SENIOR-INGLES EXPERIENCIA INDUSTRIA MINERA PARA LAS CONDES",
+    "empresa": "Empresa Minería",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/auditor-senior-ingles-experiencia-industria-minera-para-las-condes-3890773"
+  },
+  {
+    "id": "contador-auditor-administracion-y-operaciones-3942426",
+    "fecha": "2026-12-02",
+    "cargo": "Contador Auditor – Administración y Operaciones",
+    "empresa": "PETROMAX SOLUTIONS CAPITAL SPA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/contador-auditor-administracion-y-operaciones-3942426"
   }
 ]
