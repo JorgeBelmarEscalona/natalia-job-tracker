@@ -1,37 +1,5 @@
 [
   {
-    "id": "analista-control-de-gestion-clinica-redsalud-vitacura-3944185",
-    "fecha": "2026-12-04",
-    "cargo": "Analista Control de Gestión Clínica RedSalud Vitacura",
-    "empresa": "Empresas RedSalud S.A",
-    "comuna": "Vitacura",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-control-de-gestion-clinica-redsalud-vitacura-3944185"
-  },
-  {
-    "id": "analista-de-control-de-gestion-3944235",
-    "fecha": "2026-12-04",
-    "cargo": "Analista de Control de Gestión",
-    "empresa": "Avis Chile",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-control-de-gestion-3944235"
-  },
-  {
-    "id": "ejecutivo-de-credito-y-cobranzas-3944168",
-    "fecha": "2026-12-04",
-    "cargo": "Ejecutivo de Crédito y Cobranzas",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/ejecutivo-de-credito-y-cobranzas-3944168"
-  },
-  {
-    "id": "encargado-a-de-administracion-y-finanzas-puente-alto-jornada-completa-3943787",
-    "fecha": "2026-12-04",
-    "cargo": "ENCARGADO/A DE ADMINISTRACIÓN Y FINANZAS Puente Alto · Jornada completa ·",
-    "empresa": "Importaciones Ulloa SPA",
-    "comuna": "Puente Alto",
-    "link": "https://www.chiletrabajos.cl/trabajo/encargado-a-de-administracion-y-finanzas-puente-alto-jornada-completa-3943787"
-  },
-  {
     "id": "analista-de-informes-normativos-importante-afp-comuna-las-condes-3944632",
     "fecha": "2026-12-06",
     "cargo": "Analista de Informes Normativos importante AFP comuna las Condes.",
@@ -166,5 +134,101 @@
     "empresa": "Administradora Técnica de Salud",
     "comuna": "Macul",
     "link": "https://www.chiletrabajos.cl/trabajo/gestor-de-cobranzas-3945728"
+  },
+  {
+    "id": "analista-control-de-gestion-clinica-redsalud-vitacura-3944185",
+    "fecha": "2026-12-07",
+    "cargo": "Analista Control de Gestión-Clínica RedSalud Vitacura",
+    "empresa": "Empresas RedSalud S.A",
+    "comuna": "Vitacura",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-control-de-gestion-clinica-redsalud-vitacura-3944185"
+  },
+  {
+    "id": "analista-de-cobranza-serviu-3936206",
+    "fecha": "2026-12-10",
+    "cargo": "Analista de Cobranza Serviu",
+    "empresa": "Importante empresa constructora",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-cobranza-serviu-3936206"
+  },
+  {
+    "id": "analista-de-credito-y-cobranzas-3946679",
+    "fecha": "2026-12-10",
+    "cargo": "Analista de Crédito y Cobranzas",
+    "empresa": "Importante Empresa del rubro manufacturero y comercial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-credito-y-cobranzas-3946679"
+  },
+  {
+    "id": "analista-de-recaudacion-y-caja-3947002",
+    "fecha": "2026-12-10",
+    "cargo": "Analista de Recaudación y Caja",
+    "empresa": "Comercializadora",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-recaudacion-y-caja-3947002"
+  },
+  {
+    "id": "analista-de-recaudacion-y-caja-3947009",
+    "fecha": "2026-12-10",
+    "cargo": "Analista de Recaudación y Caja",
+    "empresa": "Empresa en Consumo Masivo",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-recaudacion-y-caja-3947009"
+  },
+  {
+    "id": "analista-finanzas-junior-3947204",
+    "fecha": "2026-12-10",
+    "cargo": "Analista Finanzas Junior",
+    "empresa": "Intexa Ingenieria",
+    "comuna": "Providencia",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-finanzas-junior-3947204"
+  },
+  {
+    "id": "analista-junior-control-de-gestion-3947266",
+    "fecha": "2026-12-10",
+    "cargo": "Analista Junior Control de Gestión",
+    "empresa": "MQO Consulting SPA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-junior-control-de-gestion-3947266"
+  },
+  {
+    "id": "asistente-contable-3928086",
+    "fecha": "2026-12-10",
+    "cargo": "Asistente Contable",
+    "empresa": "EMPRESA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-contable-3928086"
+  },
+  {
+    "id": "asistente-de-recursos-humanos-y-cobranza-3493390",
+    "fecha": "2026-12-10",
+    "cargo": "Asistente de Recursos Humanos y Cobranza",
+    "empresa": "Tecnicall Ltda",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-recursos-humanos-y-cobranza-3493390"
+  },
+  {
+    "id": "buscamos-analista-de-finanzas-3926055",
+    "fecha": "2026-12-10",
+    "cargo": "Buscamos Analista de Finanzas",
+    "empresa": "Simmedical SpA",
+    "comuna": "Vitacura",
+    "link": "https://www.chiletrabajos.cl/trabajo/buscamos-analista-de-finanzas-3926055"
+  },
+  {
+    "id": "contador-a-con-conocimientos-en-recursos-humanos-lampa-3946678",
+    "fecha": "2026-12-10",
+    "cargo": "Contador/a con conocimientos en Recursos Humanos – Lampa",
+    "empresa": "KRAH AMERICA LATINA S.A.",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/contador-a-con-conocimientos-en-recursos-humanos-lampa-3946678"
+  },
+  {
+    "id": "encargado-logistica-y-control-existencias-2842513",
+    "fecha": "2026-12-10",
+    "cargo": "Encargado Logistica y control Existencias",
+    "empresa": "Del sector aditivos alimentarios _ Cerrillos",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/encargado-logistica-y-control-existencias-2842513"
   }
 ]
