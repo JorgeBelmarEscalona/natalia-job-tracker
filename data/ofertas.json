@@ -1,21 +1,5 @@
 [
   {
-    "id": "analista-de-informes-normativos-importante-afp-comuna-las-condes-3944632",
-    "fecha": "2026-12-06",
-    "cargo": "Analista de Informes Normativos importante AFP comuna las Condes.",
-    "empresa": "Esencial Staff.",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-informes-normativos-importante-afp-comuna-las-condes-3944632"
-  },
-  {
-    "id": "administrativo-de-produccion-valle-grande-lampa-3944603",
-    "fecha": "2026-12-06",
-    "cargo": "Administrativo de Producción Valle Grande Lampa",
-    "empresa": "Volcán",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-de-produccion-valle-grande-lampa-3944603"
-  },
-  {
     "id": "analista-contable-3939207",
     "fecha": "2026-12-07",
     "cargo": "Analista Contable",
@@ -54,14 +38,6 @@
     "empresa": "Confidencial",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-tesoreria-3916556"
-  },
-  {
-    "id": "encargado-de-administracion-y-finanzas-3944648",
-    "fecha": "2026-12-06",
-    "cargo": "Encargado de administración y finanzas",
-    "empresa": "SOBEC SPA",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/encargado-de-administracion-y-finanzas-3944648"
   },
   {
     "id": "encargado-de-recursos-humanos-y-cobranza-3493390",
@@ -110,14 +86,6 @@
     "empresa": "RENEE",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/analista-de-operaciones-y-cobranzas-sector-financiero-3946152"
-  },
-  {
-    "id": "analista-ejecutivo-a-de-cobranza-freight-forwarder-3940895",
-    "fecha": "2026-12-06",
-    "cargo": "Analista / Ejecutivo(a) de Cobranza - Freight Forwarder",
-    "empresa": "confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-ejecutivo-a-de-cobranza-freight-forwarder-3940895"
   },
   {
     "id": "control-de-gestion-3930168",
@@ -286,5 +254,29 @@
     "empresa": "Empresa confidencial",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-cobranza-jr-3947347"
+  },
+  {
+    "id": "administrador-para-restaurante-fast-casual-3947423",
+    "fecha": "2026-12-11",
+    "cargo": "ADMINISTRADOR PARA RESTAURANTE FAST CASUAL",
+    "empresa": "STATUARE",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrador-para-restaurante-fast-casual-3947423"
+  },
+  {
+    "id": "analista-de-inventarios-y-consignaciones-3947590",
+    "fecha": "2026-12-11",
+    "cargo": "Analista de Inventarios y Consignaciones",
+    "empresa": "HRBURO",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-inventarios-y-consignaciones-3947590"
+  },
+  {
+    "id": "asistente-de-inventarios-huechuraba-3948095",
+    "fecha": "2026-12-12",
+    "cargo": "Asistente de Inventarios - Huechuraba",
+    "empresa": "Rotter & Krauss",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-inventarios-huechuraba-3948095"
   }
 ]
