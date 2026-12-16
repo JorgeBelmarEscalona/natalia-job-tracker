@@ -1,45 +1,5 @@
 [
   {
-    "id": "analista-de-facturacion-huechuraba-santiago-3942856",
-    "fecha": "2026-12-09",
-    "cargo": "Analista de Facturación Huechuraba Santiago",
-    "empresa": "Confisencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-facturacion-huechuraba-santiago-3942856"
-  },
-  {
-    "id": "analista-de-finanzas-grupo-shark-3945592",
-    "fecha": "2026-12-09",
-    "cargo": "Analista de Finanzas Grupo Shark",
-    "empresa": "Sharkfit",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-finanzas-grupo-shark-3945592"
-  },
-  {
-    "id": "analista-de-operaciones-y-cobranzas-sector-financiero-3946152",
-    "fecha": "2026-12-09",
-    "cargo": "Analista de Operaciones y Cobranzas - Sector Financiero",
-    "empresa": "RENEE",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-operaciones-y-cobranzas-sector-financiero-3946152"
-  },
-  {
-    "id": "control-de-gestion-3930168",
-    "fecha": "2026-12-09",
-    "cargo": "Control de Gestión",
-    "empresa": "Globalmarket",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/control-de-gestion-3930168"
-  },
-  {
-    "id": "gestor-de-cobranzas-3945728",
-    "fecha": "2026-12-09",
-    "cargo": "Gestor@ de Cobranzas",
-    "empresa": "Administradora Técnica de Salud",
-    "comuna": "Macul",
-    "link": "https://www.chiletrabajos.cl/trabajo/gestor-de-cobranzas-3945728"
-  },
-  {
     "id": "analista-de-cobranza-serviu-3936206",
     "fecha": "2026-12-10",
     "cargo": "Analista de Cobranza Serviu",
@@ -184,14 +144,6 @@
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-cobranza-jr-3947347"
   },
   {
-    "id": "administrador-para-restaurante-fast-casual-3947423",
-    "fecha": "2026-12-11",
-    "cargo": "ADMINISTRADOR PARA RESTAURANTE FAST CASUAL",
-    "empresa": "STATUARE",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/administrador-para-restaurante-fast-casual-3947423"
-  },
-  {
     "id": "analista-de-inventarios-y-consignaciones-3947590",
     "fecha": "2026-12-11",
     "cargo": "Analista de Inventarios y Consignaciones",
@@ -302,5 +254,93 @@
     "empresa": "JRI Ingeniería",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-control-de-gestion-3948535"
+  },
+  {
+    "id": "analista-de-control-de-gestion-compras-3949809",
+    "fecha": "2026-12-15",
+    "cargo": "Analista de Control de Gestión Compras",
+    "empresa": "Bupa Chile",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-control-de-gestion-compras-3949809"
+  },
+  {
+    "id": "asistente-de-administracion-y-finanzas-junior-teletrabajo-3949333",
+    "fecha": "2026-12-15",
+    "cargo": "Asistente de Administración y Finanzas Junior – Teletrabajo",
+    "empresa": "Electritec SpA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-administracion-y-finanzas-junior-teletrabajo-3949333"
+  },
+  {
+    "id": "asistente-de-gerencia-y-comercial-reemplazo-pre-y-post-natal-3949288",
+    "fecha": "2026-12-15",
+    "cargo": "Asistente de Gerencia y Comercial - Reemplazo Pre y Post Natal",
+    "empresa": "Globalmarket",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-gerencia-y-comercial-reemplazo-pre-y-post-natal-3949288"
+  },
+  {
+    "id": "auditor-interno-senior-lampa-3949406",
+    "fecha": "2026-12-15",
+    "cargo": "Auditor Interno Senior - Lampa",
+    "empresa": "ARRIMAQ",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/auditor-interno-senior-lampa-3949406"
+  },
+  {
+    "id": "contador-auditor-3939207",
+    "fecha": "2026-12-14",
+    "cargo": "Contador - Auditor",
+    "empresa": "Holding Grupo Feria",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/contador-auditor-3939207"
+  },
+  {
+    "id": "coordinador-a-de-administracion-y-finanzas-turnos-rotativos-3949828",
+    "fecha": "2026-12-15",
+    "cargo": "Coordinador/a de Administración y Finanzas (Turnos rotativos)",
+    "empresa": "HR Profile",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/coordinador-a-de-administracion-y-finanzas-turnos-rotativos-3949828"
+  },
+  {
+    "id": "encargado-de-bodega-3949555",
+    "fecha": "2026-12-15",
+    "cargo": "Encargado de bodega",
+    "empresa": "Autokit performance",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/encargado-de-bodega-3949555"
+  },
+  {
+    "id": "facturador-a-de-flota-3949186",
+    "fecha": "2026-12-15",
+    "cargo": "Facturador/a de Flota",
+    "empresa": "Confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/facturador-a-de-flota-3949186"
+  },
+  {
+    "id": "profesional-control-de-gestion-y-estudio-propuestas-ofic-central-penalolen-3949542",
+    "fecha": "2026-12-15",
+    "cargo": "PROFESIONAL CONTROL DE GESTIÓN Y ESTUDIO PROPUESTAS - OFIC CENTRAL - PEÑALOLÉN",
+    "empresa": "FRAY JORGE SpA.",
+    "comuna": "Peñalolén",
+    "link": "https://www.chiletrabajos.cl/trabajo/profesional-control-de-gestion-y-estudio-propuestas-ofic-central-penalolen-3949542"
+  },
+  {
+    "id": "supervisor-de-monitores-3947877",
+    "fecha": "2026-12-15",
+    "cargo": "Supervisor de Monitores",
+    "empresa": "Punto Azul",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/supervisor-de-monitores-3947877"
+  },
+  {
+    "id": "tecnico-prevencion-de-riesgos-3949538",
+    "fecha": "2026-12-15",
+    "cargo": "Técnico Prevención de riesgos",
+    "empresa": "Red-Com",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/tecnico-prevencion-de-riesgos-3949538"
   }
 ]
