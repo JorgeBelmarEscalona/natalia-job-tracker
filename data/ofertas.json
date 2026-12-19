@@ -1,13 +1,5 @@
 [
   {
-    "id": "asistente-de-inventarios-huechuraba-3948095",
-    "fecha": "2026-12-12",
-    "cargo": "Asistente de Inventarios - Huechuraba",
-    "empresa": "Rotter & Krauss",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-inventarios-huechuraba-3948095"
-  },
-  {
     "id": "administrativo-contable-3941873",
     "fecha": "2026-12-13",
     "cargo": "Administrativo contable",
@@ -390,5 +382,37 @@
     "empresa": "Confidencial",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/tesorero-a-gestion-de-recaudacion-y-cobranza-pudahuel-3951395"
+  },
+  {
+    "id": "analista-de-apoyo-comercial-3952205",
+    "fecha": "2026-12-19",
+    "cargo": "ANALISTA DE APOYO COMERCIAL",
+    "empresa": "SHIMANO Chile",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-apoyo-comercial-3952205"
+  },
+  {
+    "id": "analista-de-compras-y-existencias-3952209",
+    "fecha": "2026-12-19",
+    "cargo": "Analista de Compras y Existencias",
+    "empresa": "Rustic Chic",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-compras-y-existencias-3952209"
+  },
+  {
+    "id": "asistente-de-inventarios-huechuraba-3948095",
+    "fecha": "2026-12-17",
+    "cargo": "Asistente de Inventarios - Huechuraba",
+    "empresa": "Rotter & Krauss",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-inventarios-huechuraba-3948095"
+  },
+  {
+    "id": "ejecutivo-de-cobranza-3951927",
+    "fecha": "2026-12-18",
+    "cargo": "Ejecutivo de cobranza",
+    "empresa": "Empresa confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/ejecutivo-de-cobranza-3951927"
   }
 ]
