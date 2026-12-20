@@ -1,13 +1,5 @@
 [
   {
-    "id": "administrativo-contable-3941873",
-    "fecha": "2026-12-13",
-    "cargo": "Administrativo contable",
-    "empresa": "Selección proyectos de ingenieria ",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-contable-3941873"
-  },
-  {
     "id": "analista-contable-3939207",
     "fecha": "2026-12-14",
     "cargo": "Analista Contable",
@@ -78,14 +70,6 @@
     "empresa": "Grupo Avanza",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-cobranza-santiago-3948738"
-  },
-  {
-    "id": "auditor-interno-3847606",
-    "fecha": "2026-12-13",
-    "cargo": "Auditor Interno",
-    "empresa": "People & Company",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/auditor-interno-3847606"
   },
   {
     "id": "ingeniero-a-control-de-gestion-3948535",
@@ -414,5 +398,13 @@
     "empresa": "Empresa confidencial",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/ejecutivo-de-cobranza-3951927"
+  },
+  {
+    "id": "administrativo-contable-3941873",
+    "fecha": "2026-12-16",
+    "cargo": "Administrativo contable",
+    "empresa": "Selección proyectos de ingenieria ",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-contable-3941873"
   }
 ]
