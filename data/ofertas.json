@@ -1,99 +1,11 @@
 [
   {
-    "id": "analista-contable-3939207",
-    "fecha": "2026-12-14",
-    "cargo": "Analista Contable",
-    "empresa": "Holding Grupo Feria",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-3939207"
-  },
-  {
-    "id": "analista-contable-senior-3948558",
-    "fecha": "2026-12-14",
-    "cargo": "Analista Contable Senior",
-    "empresa": "ProntoPaga",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-senior-3948558"
-  },
-  {
-    "id": "analista-de-administracion-y-finanzas-3948442",
-    "fecha": "2026-12-14",
-    "cargo": "Analista de Administración y Finanzas",
-    "empresa": "clinica santa blanca",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-administracion-y-finanzas-3948442"
-  },
-  {
-    "id": "analista-de-gestion-contable-y-financiera-3948463",
-    "fecha": "2026-12-14",
-    "cargo": "Analista de Gestión Contable y Financiera",
-    "empresa": "NADILOP TECNOLOGÍA Y SERVICIOS",
-    "comuna": "Providencia",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-gestion-contable-y-financiera-3948463"
-  },
-  {
-    "id": "analista-de-planificacion-y-control-de-gestion-santiago-3948794",
-    "fecha": "2026-12-14",
-    "cargo": "Analista de Planificación y Control de Gestión - Santiago",
-    "empresa": "Grupo Avanza",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-planificacion-y-control-de-gestion-santiago-3948794"
-  },
-  {
-    "id": "analista-de-precios-y-margenes-pricing-margin-analyst-3949095",
-    "fecha": "2026-12-14",
-    "cargo": "Analista de Precios y Márgenes (Pricing & Margin Analyst)",
-    "empresa": "HR Profile",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-precios-y-margenes-pricing-margin-analyst-3949095"
-  },
-  {
-    "id": "analista-ejecutivo-a-de-cobranza-freight-forwarder-3940895",
-    "fecha": "2026-12-14",
-    "cargo": "Analista / Ejecutivo(a) de Cobranza - Freight Forwarder",
-    "empresa": "confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-ejecutivo-a-de-cobranza-freight-forwarder-3940895"
-  },
-  {
-    "id": "analista-senior-en-control-de-gestion-3949082",
-    "fecha": "2026-12-14",
-    "cargo": "Analista Senior en Control de Gestion",
-    "empresa": "People & Company",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-senior-en-control-de-gestion-3949082"
-  },
-  {
-    "id": "asistente-de-cobranza-santiago-3948738",
-    "fecha": "2026-12-14",
-    "cargo": "Asistente de Cobranza - Santiago",
-    "empresa": "Grupo Avanza",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-cobranza-santiago-3948738"
-  },
-  {
-    "id": "ingeniero-a-control-de-gestion-3948535",
-    "fecha": "2026-12-14",
-    "cargo": "INGENIERO(A) CONTROL DE GESTIÓN",
-    "empresa": "JRI Ingeniería",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-control-de-gestion-3948535"
-  },
-  {
     "id": "analista-de-control-de-gestion-compras-3949809",
     "fecha": "2026-12-15",
     "cargo": "Analista de Control de Gestión Compras",
     "empresa": "Bupa Chile",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/analista-de-control-de-gestion-compras-3949809"
-  },
-  {
-    "id": "asistente-de-administracion-y-finanzas-junior-teletrabajo-3949333",
-    "fecha": "2026-12-15",
-    "cargo": "Asistente de Administración y Finanzas Junior – Teletrabajo",
-    "empresa": "Electritec SpA",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-administracion-y-finanzas-junior-teletrabajo-3949333"
   },
   {
     "id": "asistente-de-gerencia-y-comercial-reemplazo-pre-y-post-natal-3949288",
@@ -110,14 +22,6 @@
     "empresa": "ARRIMAQ",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/auditor-interno-senior-lampa-3949406"
-  },
-  {
-    "id": "contador-auditor-3939207",
-    "fecha": "2026-12-14",
-    "cargo": "Contador - Auditor",
-    "empresa": "Holding Grupo Feria",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/contador-auditor-3939207"
   },
   {
     "id": "coordinador-a-de-administracion-y-finanzas-turnos-rotativos-3949828",
@@ -198,14 +102,6 @@
     "empresa": "Tecnicall Ltda",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-contable-3493390"
-  },
-  {
-    "id": "auxiliar-administrativo-3950618",
-    "fecha": "2026-12-16",
-    "cargo": "Auxiliar administrativo",
-    "empresa": "",
-    "comuna": "San Bernardo",
-    "link": "https://www.chiletrabajos.cl/trabajo/auxiliar-administrativo-3950618"
   },
   {
     "id": "encargado-a-de-recaudacion-3950327",
@@ -406,5 +302,93 @@
     "empresa": "Selección proyectos de ingenieria ",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/administrativo-contable-3941873"
+  },
+  {
+    "id": "analista-contable-3935443",
+    "fecha": "2026-12-21",
+    "cargo": "ANALISTA CONTABLE",
+    "empresa": "EMPRESA INMOBILIARIA Y CONSTRUCTORA ",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-3935443"
+  },
+  {
+    "id": "analista-corporativo-de-proveedores-3952472",
+    "fecha": "2026-12-21",
+    "cargo": "Analista Corporativo de Proveedores",
+    "empresa": "Servicios Dimerc SPA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-corporativo-de-proveedores-3952472"
+  },
+  {
+    "id": "analista-de-cobranza-pudahuel-3941682",
+    "fecha": "2026-12-20",
+    "cargo": "Analista de Cobranza / Pudahuel",
+    "empresa": "Confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-cobranza-pudahuel-3941682"
+  },
+  {
+    "id": "analista-de-cuentas-por-pagar-lampa-3952533",
+    "fecha": "2026-12-21",
+    "cargo": "Analista de Cuentas por Pagar - Lampa",
+    "empresa": "FGS Brands",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-cuentas-por-pagar-lampa-3952533"
+  },
+  {
+    "id": "analista-de-recaudacion-credito-y-cobranza-antofagasta-3952951",
+    "fecha": "2026-12-21",
+    "cargo": "Analista de Recaudación, Crédito y Cobranza – Antofagasta",
+    "empresa": "Comercializadora",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-recaudacion-credito-y-cobranza-antofagasta-3952951"
+  },
+  {
+    "id": "asistente-administrativo-a-de-finanzas-3953009",
+    "fecha": "2026-12-21",
+    "cargo": "Asistente Administrativo/a de Finanzas",
+    "empresa": "Asesorías y Proyectos Empírica Consultores SpA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-de-finanzas-3953009"
+  },
+  {
+    "id": "asistente-administrativo-a-de-ventas-con-manejo-de-caja-la-florida-3952813",
+    "fecha": "2026-12-21",
+    "cargo": "Asistente Administrativo/a de Ventas con Manejo de Caja – La Florida",
+    "empresa": "Anfruns Motors",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-de-ventas-con-manejo-de-caja-la-florida-3952813"
+  },
+  {
+    "id": "asistente-de-recaudacion-lampa-3952538",
+    "fecha": "2026-12-21",
+    "cargo": "Asistente de Recaudación - Lampa",
+    "empresa": "FGS Brands",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-recaudacion-lampa-3952538"
+  },
+  {
+    "id": "buscamos-asistente-financiero-a-3953039",
+    "fecha": "2026-12-21",
+    "cargo": "Buscamos Asistente Financiero(a)",
+    "empresa": "Ventas ATC",
+    "comuna": "Colina",
+    "link": "https://www.chiletrabajos.cl/trabajo/buscamos-asistente-financiero-a-3953039"
+  },
+  {
+    "id": "profesional-de-administracion-y-control-de-gestion-reemplazo-por-licencia-3953117",
+    "fecha": "2026-12-21",
+    "cargo": "Profesional de Administración y Control de Gestión – Reemplazo por Licencia",
+    "empresa": "Profesional de Administración y Control de Gestión – Reemplazo por Licencia",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/profesional-de-administracion-y-control-de-gestion-reemplazo-por-licencia-3953117"
+  },
+  {
+    "id": "supervisor-de-control-y-gestion-de-flota-3947877",
+    "fecha": "2026-12-21",
+    "cargo": "Supervisor de Control y Gestión de Flota",
+    "empresa": "Punto Azul",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/supervisor-de-control-y-gestion-de-flota-3947877"
   }
 ]
