@@ -1,77 +1,5 @@
 [
   {
-    "id": "analista-de-control-de-gestion-compras-3949809",
-    "fecha": "2026-12-15",
-    "cargo": "Analista de Control de Gestión Compras",
-    "empresa": "Bupa Chile",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-control-de-gestion-compras-3949809"
-  },
-  {
-    "id": "asistente-de-gerencia-y-comercial-reemplazo-pre-y-post-natal-3949288",
-    "fecha": "2026-12-15",
-    "cargo": "Asistente de Gerencia y Comercial - Reemplazo Pre y Post Natal",
-    "empresa": "Globalmarket",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-gerencia-y-comercial-reemplazo-pre-y-post-natal-3949288"
-  },
-  {
-    "id": "auditor-interno-senior-lampa-3949406",
-    "fecha": "2026-12-15",
-    "cargo": "Auditor Interno Senior - Lampa",
-    "empresa": "ARRIMAQ",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/auditor-interno-senior-lampa-3949406"
-  },
-  {
-    "id": "coordinador-a-de-administracion-y-finanzas-turnos-rotativos-3949828",
-    "fecha": "2026-12-15",
-    "cargo": "Coordinador/a de Administración y Finanzas (Turnos rotativos)",
-    "empresa": "HR Profile",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/coordinador-a-de-administracion-y-finanzas-turnos-rotativos-3949828"
-  },
-  {
-    "id": "encargado-de-bodega-3949555",
-    "fecha": "2026-12-15",
-    "cargo": "Encargado de bodega",
-    "empresa": "Autokit performance",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/encargado-de-bodega-3949555"
-  },
-  {
-    "id": "facturador-a-de-flota-3949186",
-    "fecha": "2026-12-15",
-    "cargo": "Facturador/a de Flota",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/facturador-a-de-flota-3949186"
-  },
-  {
-    "id": "profesional-control-de-gestion-y-estudio-propuestas-ofic-central-penalolen-3949542",
-    "fecha": "2026-12-15",
-    "cargo": "PROFESIONAL CONTROL DE GESTIÓN Y ESTUDIO PROPUESTAS - OFIC CENTRAL - PEÑALOLÉN",
-    "empresa": "FRAY JORGE SpA.",
-    "comuna": "Peñalolén",
-    "link": "https://www.chiletrabajos.cl/trabajo/profesional-control-de-gestion-y-estudio-propuestas-ofic-central-penalolen-3949542"
-  },
-  {
-    "id": "supervisor-de-monitores-3947877",
-    "fecha": "2026-12-15",
-    "cargo": "Supervisor de Monitores",
-    "empresa": "Punto Azul",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/supervisor-de-monitores-3947877"
-  },
-  {
-    "id": "tecnico-prevencion-de-riesgos-3949538",
-    "fecha": "2026-12-15",
-    "cargo": "Técnico Prevención de riesgos",
-    "empresa": "Red-Com",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/tecnico-prevencion-de-riesgos-3949538"
-  },
-  {
     "id": "administrador-para-restaurante-fast-casual-3947423",
     "fecha": "2026-12-16",
     "cargo": "ADMINISTRADOR PARA RESTAURANTE FAST CASUAL",
@@ -134,14 +62,6 @@
     "empresa": "Empresa de Alimentos",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/analista-finanzas-y-comercio-exterior-3346676"
-  },
-  {
-    "id": "asistente-de-contabilidad-y-o-asistente-contable-3940222",
-    "fecha": "2026-12-17",
-    "cargo": "Asistente de Contabilidad y/o Asistente Contable",
-    "empresa": "Confidencial",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-contabilidad-y-o-asistente-contable-3940222"
   },
   {
     "id": "coordinador-prevencion-riesgos-3950864",
@@ -288,14 +208,6 @@
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-inventarios-huechuraba-3948095"
   },
   {
-    "id": "ejecutivo-de-cobranza-3951927",
-    "fecha": "2026-12-18",
-    "cargo": "Ejecutivo de cobranza",
-    "empresa": "Empresa confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/ejecutivo-de-cobranza-3951927"
-  },
-  {
     "id": "administrativo-contable-3941873",
     "fecha": "2026-12-16",
     "cargo": "Administrativo contable",
@@ -390,5 +302,69 @@
     "empresa": "Punto Azul",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/supervisor-de-control-y-gestion-de-flota-3947877"
+  },
+  {
+    "id": "administrativo-a-de-cobranza-y-seguimiento-de-pagos-3953344",
+    "fecha": "2026-12-22",
+    "cargo": "Administrativo/a de Cobranza y Seguimiento de Pagos",
+    "empresa": "Empresa confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-a-de-cobranza-y-seguimiento-de-pagos-3953344"
+  },
+  {
+    "id": "administrativo-contable-3941282",
+    "fecha": "2026-12-22",
+    "cargo": "Administrativo contable",
+    "empresa": "Multiaceros S.A.",
+    "comuna": "Colina",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-contable-3941282"
+  },
+  {
+    "id": "analista-de-control-de-gestion-y-contratos-flota-de-vehiculos-3953279",
+    "fecha": "2026-12-21",
+    "cargo": "Analista de Control de Gestión y Contratos – Flota de Vehículos",
+    "empresa": "Garde-Corps",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-control-de-gestion-y-contratos-flota-de-vehiculos-3953279"
+  },
+  {
+    "id": "analista-financiero-3953636",
+    "fecha": "2026-12-22",
+    "cargo": "ANALISTA FINANCIERO",
+    "empresa": "Sociedad de Ingeniería en Informática Rayen Salud SpA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-financiero-3953636"
+  },
+  {
+    "id": "digitador-a-de-recaudacion-area-afp-3953712",
+    "fecha": "2026-12-22",
+    "cargo": "Digitador/a de Recaudación – Área AFP",
+    "empresa": "Entidad financiera",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/digitador-a-de-recaudacion-area-afp-3953712"
+  },
+  {
+    "id": "ejecutivo-cobranzas-call-center-3729646",
+    "fecha": "2026-12-22",
+    "cargo": "EJECUTIVO COBRANZAS CALL CENTER",
+    "empresa": "76304060-7",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/ejecutivo-cobranzas-call-center-3729646"
+  },
+  {
+    "id": "encargado-a-de-planificacion-y-analisis-financiero-fp-a-3953301",
+    "fecha": "2026-12-21",
+    "cargo": "Encargado/a de Planificación y Análisis Financiero (FP&A)",
+    "empresa": "HR Profile",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/encargado-a-de-planificacion-y-analisis-financiero-fp-a-3953301"
+  },
+  {
+    "id": "encargado-de-contabilidad-3902080",
+    "fecha": "2026-12-21",
+    "cargo": "Encargado de Contabilidad",
+    "empresa": "Confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/encargado-de-contabilidad-3902080"
   }
 ]
