@@ -1,45 +1,5 @@
 [
   {
-    "id": "analista-finanzas-y-comercio-exterior-3346676",
-    "fecha": "2026-12-17",
-    "cargo": "Analista Finanzas y Comercio Exterior",
-    "empresa": "Empresa de Alimentos",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-finanzas-y-comercio-exterior-3346676"
-  },
-  {
-    "id": "coordinador-prevencion-riesgos-3950864",
-    "fecha": "2026-12-17",
-    "cargo": "Coordinador Prevención Riesgos",
-    "empresa": "INTEGRACION LOGISTICA INLOG SPA",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/coordinador-prevencion-riesgos-3950864"
-  },
-  {
-    "id": "administrativo-gestion-3737610",
-    "fecha": "2026-12-17",
-    "cargo": "ADMINISTRATIVO GESTION",
-    "empresa": "KIPUR INVERSIONES",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-gestion-3737610"
-  },
-  {
-    "id": "analista-contable-senior-3951379",
-    "fecha": "2026-12-17",
-    "cargo": "ANALISTA CONTABLE SENIOR",
-    "empresa": "CONFIDENCIAL",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-senior-3951379"
-  },
-  {
-    "id": "analista-control-de-gestion-y-procesos-3951357",
-    "fecha": "2026-12-17",
-    "cargo": "Analista Control de Gestión y procesos",
-    "empresa": "Grupo Cetep",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-control-de-gestion-y-procesos-3951357"
-  },
-  {
     "id": "analista-de-control-de-gestion-jr-3951832",
     "fecha": "2026-12-18",
     "cargo": "Analista de Control de Gestion Jr.",
@@ -72,22 +32,6 @@
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-contable-oferta-laboral-inclusiva-3951696"
   },
   {
-    "id": "asistente-administrativo-contable-3951255",
-    "fecha": "2026-12-17",
-    "cargo": "Asistente administrativo contable",
-    "empresa": "IVC Maquinarias",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-contable-3951255"
-  },
-  {
-    "id": "asistente-ejecutiva-de-gerencia-y-comercial-reemplazo-pre-y-post-natal-3949288",
-    "fecha": "2026-12-17",
-    "cargo": "Asistente Ejecutiva de Gerencia y Comercial - Reemplazo Pre y Post Natal",
-    "empresa": "Globalmarket",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-ejecutiva-de-gerencia-y-comercial-reemplazo-pre-y-post-natal-3949288"
-  },
-  {
     "id": "coordinador-administracion-y-finanzas-3951703",
     "fecha": "2026-12-18",
     "cargo": "Coordinador Administración y Finanzas",
@@ -112,14 +56,6 @@
     "link": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-control-de-gestion-santiago-3951612"
   },
   {
-    "id": "tesorero-a-gestion-de-recaudacion-y-cobranza-pudahuel-3951395",
-    "fecha": "2026-12-17",
-    "cargo": "Tesorero/a – Gestión de Recaudación y Cobranza (Pudahuel)",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/tesorero-a-gestion-de-recaudacion-y-cobranza-pudahuel-3951395"
-  },
-  {
     "id": "analista-de-apoyo-comercial-3952205",
     "fecha": "2026-12-19",
     "cargo": "ANALISTA DE APOYO COMERCIAL",
@@ -134,14 +70,6 @@
     "empresa": "Rustic Chic",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/analista-de-compras-y-existencias-3952209"
-  },
-  {
-    "id": "asistente-de-inventarios-huechuraba-3948095",
-    "fecha": "2026-12-17",
-    "cargo": "Asistente de Inventarios - Huechuraba",
-    "empresa": "Rotter & Krauss",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-inventarios-huechuraba-3948095"
   },
   {
     "id": "analista-contable-3935443",
@@ -230,14 +158,6 @@
     "empresa": "Punto Azul",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/supervisor-de-control-y-gestion-de-flota-3947877"
-  },
-  {
-    "id": "administrativo-a-de-cobranza-y-seguimiento-de-pagos-3953344",
-    "fecha": "2026-12-22",
-    "cargo": "Administrativo/a de Cobranza y Seguimiento de Pagos",
-    "empresa": "Empresa confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-a-de-cobranza-y-seguimiento-de-pagos-3953344"
   },
   {
     "id": "administrativo-contable-3941282",
@@ -350,5 +270,37 @@
     "empresa": "Confidencial",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/gestor-a-de-cobranza-a-empresas-pudahuel-3941682"
+  },
+  {
+    "id": "administrativo-de-produccion-valle-grande-lampa-3944603",
+    "fecha": "2026-12-24",
+    "cargo": "Administrativo de Producción Valle Grande Lampa",
+    "empresa": "Volcán",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-de-produccion-valle-grande-lampa-3944603"
+  },
+  {
+    "id": "asistente-de-inventarios-huechuraba-3948095",
+    "fecha": "2026-12-24",
+    "cargo": "Asistente de Inventarios - Huechuraba",
+    "empresa": "Rotter & Krauss",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-inventarios-huechuraba-3948095"
+  },
+  {
+    "id": "control-de-gestion-3930168",
+    "fecha": "2026-12-23",
+    "cargo": "Control de Gestión",
+    "empresa": "Globalmarket",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/control-de-gestion-3930168"
+  },
+  {
+    "id": "experto-a-en-prevencion-de-riesgos-3954842",
+    "fecha": "2026-12-24",
+    "cargo": "Experto(a) en Prevención de Riesgos",
+    "empresa": "Metaproject",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/experto-a-en-prevencion-de-riesgos-3954842"
   }
 ]
