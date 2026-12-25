@@ -1,61 +1,5 @@
 [
   {
-    "id": "analista-de-control-de-gestion-jr-3951832",
-    "fecha": "2026-12-18",
-    "cargo": "Analista de Control de Gestion Jr.",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-control-de-gestion-jr-3951832"
-  },
-  {
-    "id": "analista-de-gestion-3951869",
-    "fecha": "2026-12-18",
-    "cargo": "Analista de Gestión",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-gestion-3951869"
-  },
-  {
-    "id": "analista-de-pagos-importante-afp-comuna-las-condes-3951706",
-    "fecha": "2026-12-18",
-    "cargo": "Analista de Pagos importante AFP comuna las Condes.",
-    "empresa": "Esencial Staff.",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-pagos-importante-afp-comuna-las-condes-3951706"
-  },
-  {
-    "id": "asistente-administrativo-a-contable-oferta-laboral-inclusiva-3951696",
-    "fecha": "2026-12-18",
-    "cargo": "Asistente administrativo/a contable - oferta laboral inclusiva",
-    "empresa": "Avanza inclusión",
-    "comuna": "Providencia",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-contable-oferta-laboral-inclusiva-3951696"
-  },
-  {
-    "id": "coordinador-administracion-y-finanzas-3951703",
-    "fecha": "2026-12-18",
-    "cargo": "Coordinador Administración y Finanzas",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/coordinador-administracion-y-finanzas-3951703"
-  },
-  {
-    "id": "encargado-a-de-compras-sap-3951906",
-    "fecha": "2026-12-18",
-    "cargo": "Encargado(a) de Compras – SAP",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/encargado-a-de-compras-sap-3951906"
-  },
-  {
-    "id": "ingeniero-a-control-de-gestion-santiago-3951612",
-    "fecha": "2026-12-18",
-    "cargo": "Ingeniero/a Control de Gestión - Santiago",
-    "empresa": "Komatsu Cummins",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-control-de-gestion-santiago-3951612"
-  },
-  {
     "id": "analista-de-apoyo-comercial-3952205",
     "fecha": "2026-12-19",
     "cargo": "ANALISTA DE APOYO COMERCIAL",
@@ -302,5 +246,13 @@
     "empresa": "Metaproject",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/experto-a-en-prevencion-de-riesgos-3954842"
+  },
+  {
+    "id": "coordinador-administracion-y-finanzas-3951703",
+    "fecha": "2026-12-23",
+    "cargo": "Coordinador Administración y Finanzas",
+    "empresa": "Confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/coordinador-administracion-y-finanzas-3951703"
   }
 ]
