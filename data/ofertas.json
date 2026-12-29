@@ -1,45 +1,5 @@
 [
   {
-    "id": "administrativo-contable-3941282",
-    "fecha": "2026-12-22",
-    "cargo": "Administrativo contable",
-    "empresa": "Multiaceros S.A.",
-    "comuna": "Colina",
-    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-contable-3941282"
-  },
-  {
-    "id": "analista-financiero-3953636",
-    "fecha": "2026-12-22",
-    "cargo": "ANALISTA FINANCIERO",
-    "empresa": "Sociedad de Ingeniería en Informática Rayen Salud SpA",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-financiero-3953636"
-  },
-  {
-    "id": "digitador-a-de-recaudacion-area-afp-3953712",
-    "fecha": "2026-12-22",
-    "cargo": "Digitador/a de Recaudación – Área AFP",
-    "empresa": "Entidad financiera",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/digitador-a-de-recaudacion-area-afp-3953712"
-  },
-  {
-    "id": "ejecutivo-cobranzas-call-center-3729646",
-    "fecha": "2026-12-22",
-    "cargo": "EJECUTIVO COBRANZAS CALL CENTER",
-    "empresa": "76304060-7",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/ejecutivo-cobranzas-call-center-3729646"
-  },
-  {
-    "id": "analista-contable-ifrs-16-las-condes-3953946",
-    "fecha": "2026-12-22",
-    "cargo": "Analista Contable IFRS 16 – Las Condes",
-    "empresa": "GrupoExpro",
-    "comuna": "Las Condes",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-ifrs-16-las-condes-3953946"
-  },
-  {
     "id": "analista-de-control-de-gestion-sql-power-bi-providencia-3954176",
     "fecha": "2026-12-23",
     "cargo": "Analista de Control de Gestión (SQL / Power BI) – Providencia",
@@ -56,36 +16,12 @@
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-de-siniestros-seguros-3949655"
   },
   {
-    "id": "coordinador-de-tesoreria-3953801",
-    "fecha": "2026-12-22",
-    "cargo": "Coordinador de Tesorería",
-    "empresa": "Empresa de Transportes",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/coordinador-de-tesoreria-3953801"
-  },
-  {
-    "id": "encargado-de-proveedores-pudahuel-3953851",
-    "fecha": "2026-12-22",
-    "cargo": "Encargado de Proveedores - Pudahuel",
-    "empresa": "MMasesorias",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/encargado-de-proveedores-pudahuel-3953851"
-  },
-  {
     "id": "especialista-en-planificacion-control-de-gestion-y-modernizacion-del-estado-3954283",
     "fecha": "2026-12-23",
     "cargo": "Especialista en Planificación, Control de Gestión y Modernización del Estado",
     "empresa": "GEPEREX",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/especialista-en-planificacion-control-de-gestion-y-modernizacion-del-estado-3954283"
-  },
-  {
-    "id": "gestor-a-de-cobranza-a-empresas-pudahuel-3941682",
-    "fecha": "2026-12-22",
-    "cargo": "Gestor/a de Cobranza a Empresas  Pudahuel",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/gestor-a-de-cobranza-a-empresas-pudahuel-3941682"
   },
   {
     "id": "administrativo-de-produccion-valle-grande-lampa-3944603",
@@ -182,5 +118,61 @@
     "empresa": "Ventas ATC",
     "comuna": "Colina",
     "link": "https://www.chiletrabajos.cl/trabajo/buscamos-asistente-financiero-a-3953039"
+  },
+  {
+    "id": "analista-de-tesoreria-3956182",
+    "fecha": "2026-12-29",
+    "cargo": "Analista de Tesorería",
+    "empresa": "MQO Consulting SPA",
+    "comuna": "Vitacura",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-tesoreria-3956182"
+  },
+  {
+    "id": "analista-de-tesoreria-las-condes-3956631",
+    "fecha": "2026-12-29",
+    "cargo": "Analista de Tesorería – Las Condes",
+    "empresa": "Incongnito",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-tesoreria-las-condes-3956631"
+  },
+  {
+    "id": "asistente-administrativo-contable-3937799",
+    "fecha": "2026-12-29",
+    "cargo": "Asistente Administrativo Contable",
+    "empresa": "Confidencial",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-contable-3937799"
+  },
+  {
+    "id": "coordinador-de-tesoreria-3953801",
+    "fecha": "2026-12-28",
+    "cargo": "Coordinador de Tesorería",
+    "empresa": "Empresa de Transportes",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/coordinador-de-tesoreria-3953801"
+  },
+  {
+    "id": "grupo-gastronomico-busca-cost-controller-3956780",
+    "fecha": "2026-12-29",
+    "cargo": "Grupo Gastronómico Busca Cost Controller",
+    "empresa": "Gastronómica Supreme",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/grupo-gastronomico-busca-cost-controller-3956780"
+  },
+  {
+    "id": "ingeniero-de-proyectos-y-gestion-junior-santiago-3955613",
+    "fecha": "2026-12-28",
+    "cargo": "Ingeniero de Proyectos y Gestión Junior - Santiago",
+    "empresa": "Reconocida organización de Salud",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/ingeniero-de-proyectos-y-gestion-junior-santiago-3955613"
+  },
+  {
+    "id": "supervisor-a-de-cuentas-est-3956346",
+    "fecha": "2026-12-29",
+    "cargo": "Supervisor/a de Cuentas EST",
+    "empresa": "HR Profile",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/supervisor-a-de-cuentas-est-3956346"
   }
 ]
