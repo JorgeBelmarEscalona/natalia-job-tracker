@@ -1,29 +1,5 @@
 [
   {
-    "id": "analista-de-control-de-gestion-sql-power-bi-providencia-3954176",
-    "fecha": "2026-12-23",
-    "cargo": "Analista de Control de Gestión (SQL / Power BI) – Providencia",
-    "empresa": "Importante empresa",
-    "comuna": "Providencia",
-    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-control-de-gestion-sql-power-bi-providencia-3954176"
-  },
-  {
-    "id": "asistente-administrativo-a-de-siniestros-seguros-3949655",
-    "fecha": "2026-12-23",
-    "cargo": "Asistente Administrativo/a de Siniestros – Seguros",
-    "empresa": "Corredora de Seguro",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-de-siniestros-seguros-3949655"
-  },
-  {
-    "id": "especialista-en-planificacion-control-de-gestion-y-modernizacion-del-estado-3954283",
-    "fecha": "2026-12-23",
-    "cargo": "Especialista en Planificación, Control de Gestión y Modernización del Estado",
-    "empresa": "GEPEREX",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/especialista-en-planificacion-control-de-gestion-y-modernizacion-del-estado-3954283"
-  },
-  {
     "id": "administrativo-de-produccion-valle-grande-lampa-3944603",
     "fecha": "2026-12-24",
     "cargo": "Administrativo de Producción Valle Grande Lampa",
@@ -40,28 +16,12 @@
     "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-inventarios-huechuraba-3948095"
   },
   {
-    "id": "control-de-gestion-3930168",
-    "fecha": "2026-12-23",
-    "cargo": "Control de Gestión",
-    "empresa": "Globalmarket",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/control-de-gestion-3930168"
-  },
-  {
     "id": "experto-a-en-prevencion-de-riesgos-3954842",
     "fecha": "2026-12-24",
     "cargo": "Experto(a) en Prevención de Riesgos",
     "empresa": "Metaproject",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/experto-a-en-prevencion-de-riesgos-3954842"
-  },
-  {
-    "id": "coordinador-administracion-y-finanzas-3951703",
-    "fecha": "2026-12-23",
-    "cargo": "Coordinador Administración y Finanzas",
-    "empresa": "Confidencial",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/coordinador-administracion-y-finanzas-3951703"
   },
   {
     "id": "administrativo-a-de-cobranza-3955278",
@@ -110,14 +70,6 @@
     "empresa": "",
     "comuna": "San Bernardo",
     "link": "https://www.chiletrabajos.cl/trabajo/auxiliar-administrativo-3950618"
-  },
-  {
-    "id": "buscamos-asistente-financiero-a-3953039",
-    "fecha": "2026-12-23",
-    "cargo": "Buscamos Asistente Financiero(a)",
-    "empresa": "Ventas ATC",
-    "comuna": "Colina",
-    "link": "https://www.chiletrabajos.cl/trabajo/buscamos-asistente-financiero-a-3953039"
   },
   {
     "id": "analista-de-tesoreria-3956182",
@@ -174,5 +126,69 @@
     "empresa": "HR Profile",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/supervisor-a-de-cuentas-est-3956346"
+  },
+  {
+    "id": "analista-de-finanzas-3957276",
+    "fecha": "2026-12-30",
+    "cargo": "Analista de Finanzas",
+    "empresa": "Peoplego",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-finanzas-3957276"
+  },
+  {
+    "id": "analista-financiero-3953636",
+    "fecha": "2026-12-30",
+    "cargo": "ANALISTA FINANCIERO",
+    "empresa": "Sociedad de Ingeniería en Informática Rayen Salud SpA",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-financiero-3953636"
+  },
+  {
+    "id": "asistente-contable-santiago-3957295",
+    "fecha": "2026-12-30",
+    "cargo": "ASISTENTE CONTABLE - Santiago",
+    "empresa": "El Alto",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-contable-santiago-3957295"
+  },
+  {
+    "id": "cajero-a-administrativo-a-automotora-la-florida-3956888",
+    "fecha": "2026-12-29",
+    "cargo": "Cajero/a Administrativo/a Automotora – La Florida",
+    "empresa": "Anfruns Motors",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/cajero-a-administrativo-a-automotora-la-florida-3956888"
+  },
+  {
+    "id": "cajero-a-con-experiencia-en-facturacion-mall-cenco-florida-3956889",
+    "fecha": "2026-12-29",
+    "cargo": "Cajero/a con experiencia en Facturación – Mall Cenco Florida",
+    "empresa": "Anfruns Motors",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/cajero-a-con-experiencia-en-facturacion-mall-cenco-florida-3956889"
+  },
+  {
+    "id": "ejecutivo-a-de-operaciones-y-aprobaciones-3957215",
+    "fecha": "2026-12-30",
+    "cargo": "Ejecutivo/a de Operaciones y Aprobaciones",
+    "empresa": "INOVO",
+    "comuna": "Las Condes",
+    "link": "https://www.chiletrabajos.cl/trabajo/ejecutivo-a-de-operaciones-y-aprobaciones-3957215"
+  },
+  {
+    "id": "ingeniero-comercial-o-ingeniero-civil-industrial-3890075",
+    "fecha": "2026-12-30",
+    "cargo": "Ingeniero Comercial o Ingeniero Civil Industrial",
+    "empresa": "Asesorias Globales",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/ingeniero-comercial-o-ingeniero-civil-industrial-3890075"
+  },
+  {
+    "id": "tecnico-en-prevencion-de-riesgos-3907404",
+    "fecha": "2026-12-30",
+    "cargo": "Tecnico en Prevencion de Riesgos",
+    "empresa": "Transportes Cortes",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/tecnico-en-prevencion-de-riesgos-3907404"
   }
 ]
