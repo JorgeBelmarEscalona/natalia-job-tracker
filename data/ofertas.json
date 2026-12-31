@@ -1,29 +1,5 @@
 [
   {
-    "id": "administrativo-de-produccion-valle-grande-lampa-3944603",
-    "fecha": "2026-12-24",
-    "cargo": "Administrativo de Producción Valle Grande Lampa",
-    "empresa": "Volcán",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/administrativo-de-produccion-valle-grande-lampa-3944603"
-  },
-  {
-    "id": "asistente-de-inventarios-huechuraba-3948095",
-    "fecha": "2026-12-24",
-    "cargo": "Asistente de Inventarios - Huechuraba",
-    "empresa": "Rotter & Krauss",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-inventarios-huechuraba-3948095"
-  },
-  {
-    "id": "experto-a-en-prevencion-de-riesgos-3954842",
-    "fecha": "2026-12-24",
-    "cargo": "Experto(a) en Prevención de Riesgos",
-    "empresa": "Metaproject",
-    "comuna": "Santiago",
-    "link": "https://www.chiletrabajos.cl/trabajo/experto-a-en-prevencion-de-riesgos-3954842"
-  },
-  {
     "id": "administrativo-a-de-cobranza-3955278",
     "fecha": "2026-12-28",
     "cargo": "Administrativo/a de Cobranza",
@@ -190,5 +166,69 @@
     "empresa": "Transportes Cortes",
     "comuna": "Santiago",
     "link": "https://www.chiletrabajos.cl/trabajo/tecnico-en-prevencion-de-riesgos-3907404"
+  },
+  {
+    "id": "analista-contable-3958006",
+    "fecha": "2026-12-31",
+    "cargo": "Analista contable",
+    "empresa": "elis",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-contable-3958006"
+  },
+  {
+    "id": "analista-de-compras-insumos-medicos-3957885",
+    "fecha": "2026-12-31",
+    "cargo": "Analista de Compras – Insumos Médicos",
+    "empresa": "¡Buscamos Analista de Compras – Insumos Médicos!",
+    "comuna": "Vitacura",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-de-compras-insumos-medicos-3957885"
+  },
+  {
+    "id": "analista-senior-de-finanzas-dominio-sap-3940133",
+    "fecha": "2026-12-30",
+    "cargo": "Analista Senior de Finanzas  – Dominio SAP",
+    "empresa": "Sherpas Consulting",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/analista-senior-de-finanzas-dominio-sap-3940133"
+  },
+  {
+    "id": "asistente-administrativo-a-de-facturacion-y-cotizacion-3957733",
+    "fecha": "2026-12-31",
+    "cargo": "Asistente Administrativo/a de Facturación y Cotización",
+    "empresa": "Empresa",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-de-facturacion-y-cotizacion-3957733"
+  },
+  {
+    "id": "asistente-de-administracion-y-operaciones-3957487",
+    "fecha": "2026-12-30",
+    "cargo": "Asistente de Administración y Operaciones",
+    "empresa": "Mino",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-administracion-y-operaciones-3957487"
+  },
+  {
+    "id": "asistente-de-inventarios-huechuraba-3948095",
+    "fecha": "2026-12-30",
+    "cargo": "Asistente de Inventarios - Huechuraba",
+    "empresa": "Rotter & Krauss",
+    "comuna": "Santiago",
+    "link": "https://www.chiletrabajos.cl/trabajo/asistente-de-inventarios-huechuraba-3948095"
+  },
+  {
+    "id": "buscamos-analista-de-finanzas-3926055",
+    "fecha": "2026-12-30",
+    "cargo": "Buscamos Analista de Finanzas",
+    "empresa": "Simmedical SpA",
+    "comuna": "Vitacura",
+    "link": "https://www.chiletrabajos.cl/trabajo/buscamos-analista-de-finanzas-3926055"
+  },
+  {
+    "id": "supervisor-a-de-finanzas-y-contabilidad-3937122",
+    "fecha": "2026-12-30",
+    "cargo": "Supervisor(a) de Finanzas y Contabilidad",
+    "empresa": "Empresa de Insumos Médicos",
+    "comuna": "Vitacura",
+    "link": "https://www.chiletrabajos.cl/trabajo/supervisor-a-de-finanzas-y-contabilidad-3937122"
   }
 ]
